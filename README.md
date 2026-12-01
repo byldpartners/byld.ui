@@ -282,7 +282,7 @@ Button, Card (more coming in future updates).
 ## CI/CD
 
 - **GitHub Actions:** `ci.yml` runs on PRs (build, lint, type-check, test).
-- **Releases:** Done manually — bump the version in `package.json` and run `npm publish`.
+- **Releases:** In `packages/ui`, bump the version with `npm version <patch|minor|major> --no-git-tag-version`, then commit the change in a pull request. When the PR merges into `main`, `publish.yml` publishes the new version to npm and pushes a `v<version>` tag. If a publish fails, re-run it from the Actions tab (`workflow_dispatch`).
 - **Dependabot:** Weekly grouped dependency updates.
 
 ## Components
