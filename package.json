@@ -12,7 +12,7 @@
     "generate-theme": "tsx scripts/generate-theme-css.ts"
   },
   "devDependencies": {
-    "@changesets/cli": "^2.31.0",
+    "@changesets/cli": "^3.1.0",
     "@types/node": "^25.9.0",
     "tsx": "^4.22.2",
     "turbo": "^2.9.14",
