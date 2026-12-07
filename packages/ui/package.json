@@ -86,7 +86,7 @@
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-native-svg": "^15.15.4",
-    "tsup": "^8.3.0",
+    "tsup": "^9.0.0",
     "typescript": "^6.0.3",
     "vitest": "^4.1.6"
   },
